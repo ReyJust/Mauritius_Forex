@@ -1,311 +1,311 @@
 {
-    "last_update_dt": "2026-12-10T16:16:47.882303",
+    "last_update_dt": "2026-12-11T17:31:26.702389",
     "forex": {
         "australia": {
             "buy": {
-                "tt": 31.11,
+                "tt": 30.97,
                 "tcdd": null,
-                "notes": 30.74
+                "notes": 30.6
             },
             "sell": {
-                "ttddtc": 32.63,
-                "notes": 32.63
+                "ttddtc": 32.49,
+                "notes": 32.49
             }
         },
         "canada": {
             "buy": {
-                "tt": 33.27,
-                "tcdd": 33.17,
-                "notes": 32.77
+                "tt": 33.38,
+                "tcdd": 33.28,
+                "notes": 32.88
             },
             "sell": {
-                "ttddtc": 34.9,
-                "notes": 34.9
+                "ttddtc": 35.02,
+                "notes": 35.02
             }
         },
         "central_africa": {
             "buy": {
-                "tt": 7.58,
+                "tt": 7.59,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 8.3,
+                "ttddtc": 8.31,
                 "notes": null
             }
         },
         "china": {
             "buy": {
-                "tt": 7.05,
+                "tt": 7.12,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 7.65,
+                "ttddtc": 7.72,
                 "notes": null
             }
         },
         "emu": {
             "buy": {
-                "tt": 49.75,
-                "tcdd": 49.63,
-                "notes": 49.25
+                "tt": 49.79,
+                "tcdd": 49.67,
+                "notes": 49.29
             },
             "sell": {
-                "ttddtc": 51.22,
-                "notes": 51.22
+                "ttddtc": 51.26,
+                "notes": 51.26
             }
         },
         "ghana": {
             "buy": {
-                "tt": 3.83,
+                "tt": 3.89,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 4.19,
+                "ttddtc": 4.26,
                 "notes": null
             }
         },
         "hong_kong": {
             "buy": {
-                "tt": 5.9,
+                "tt": 5.96,
                 "tcdd": null,
-                "notes": 5.73
+                "notes": 5.79
             },
             "sell": {
-                "ttddtc": 6.25,
-                "notes": 6.25
+                "ttddtc": 6.31,
+                "notes": 6.31
             }
         },
         "india": {
             "buy": {
-                "tt": 0.5083,
+                "tt": 0.5122,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 0.5408,
+                "ttddtc": 0.545,
                 "notes": null
             }
         },
         "japan": {
             "buy": {
-                "tt": 28.38,
+                "tt": 28.6,
                 "tcdd": null,
-                "notes": 27.67
+                "notes": 27.89
             },
             "sell": {
-                "ttddtc": 29.21,
-                "notes": 29.21
+                "ttddtc": 29.44,
+                "notes": 29.44
             }
         },
         "kenya": {
             "buy": {
-                "tt": 36.93,
+                "tt": 37.33,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 38.48,
+                "ttddtc": 38.9,
                 "notes": null
             }
         },
         "malagasy": {
             "buy": {
-                "tt": 1.09,
+                "tt": 1.1,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 1.15,
+                "ttddtc": 1.16,
                 "notes": null
             }
         },
         "morocco": {
             "buy": {
-                "tt": 4.52,
+                "tt": 4.53,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 4.95,
+                "ttddtc": 4.96,
                 "notes": null
             }
         },
         "namibia": {
             "buy": {
-                "tt": 2.63,
+                "tt": 2.61,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 2.84,
+                "ttddtc": 2.82,
                 "notes": null
             }
         },
         "new_zealand": {
             "buy": {
-                "tt": 25.42,
+                "tt": 25.33,
                 "tcdd": null,
-                "notes": 24.98
+                "notes": 24.89
             },
             "sell": {
-                "ttddtc": 26.61,
-                "notes": 26.61
+                "ttddtc": 26.52,
+                "notes": 26.52
             }
         },
         "norway": {
             "buy": {
-                "tt": 4.62,
+                "tt": 4.61,
                 "tcdd": null,
-                "notes": 4.49
+                "notes": 4.48
             },
             "sell": {
-                "ttddtc": 4.88,
-                "notes": 4.88
+                "ttddtc": 4.87,
+                "notes": 4.87
             }
         },
         "pakistan": {
             "buy": {
-                "tt": 16.46,
+                "tt": 16.63,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 17.42,
+                "ttddtc": 17.6,
                 "notes": null
             }
         },
         "saudi_arabia": {
             "buy": {
-                "tt": 12.37,
+                "tt": 12.51,
                 "tcdd": null,
-                "notes": 12.06
+                "notes": 12.2
             },
             "sell": {
-                "ttddtc": 13.09,
-                "notes": 13.09
+                "ttddtc": 13.24,
+                "notes": 13.24
             }
         },
         "seychelles": {
             "buy": {
-                "tt": 3.23,
+                "tt": 3.27,
                 "tcdd": null,
-                "notes": 2.97
+                "notes": 3.01
             },
             "sell": {
-                "ttddtc": 3.54,
-                "notes": 3.54
+                "ttddtc": 3.58,
+                "notes": 3.58
             }
         },
         "singapore": {
             "buy": {
-                "tt": 36.48,
+                "tt": 36.7,
                 "tcdd": null,
-                "notes": 36.21
+                "notes": 36.42
             },
             "sell": {
-                "ttddtc": 38.41,
-                "notes": 38.41
+                "ttddtc": 38.65,
+                "notes": 38.65
             }
         },
         "south_africa": {
             "buy": {
-                "tt": 2.71,
+                "tt": 2.69,
                 "tcdd": null,
-                "notes": 2.66
+                "notes": 2.64
             },
             "sell": {
-                "ttddtc": 2.89,
-                "notes": 2.89
+                "ttddtc": 2.86,
+                "notes": 2.86
             }
         },
         "sri_lanka": {
             "buy": {
-                "tt": 14.07,
+                "tt": 14.24,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 14.73,
+                "ttddtc": 14.91,
                 "notes": null
             }
         },
         "sweden": {
             "buy": {
-                "tt": 4.41,
+                "tt": 4.39,
                 "tcdd": null,
-                "notes": 4.28
+                "notes": 4.26
             },
             "sell": {
-                "ttddtc": 4.62,
-                "notes": 4.62
+                "ttddtc": 4.6,
+                "notes": 4.6
             }
         },
         "switzerland": {
             "buy": {
-                "tt": 53.64,
+                "tt": 53.43,
                 "tcdd": null,
-                "notes": 53.1
+                "notes": 52.9
             },
             "sell": {
-                "ttddtc": 55.22,
-                "notes": 55.22
+                "ttddtc": 55.0,
+                "notes": 55.0
             }
         },
         "tanzania": {
             "buy": {
-                "tt": 1.8,
+                "tt": 1.84,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 1.89,
+                "ttddtc": 1.93,
                 "notes": null
             }
         },
         "ua_emirates": {
             "buy": {
-                "tt": 12.88,
+                "tt": 13.02,
                 "tcdd": null,
-                "notes": 11.93
+                "notes": 12.06
             },
             "sell": {
-                "ttddtc": 13.49,
-                "notes": 13.49
+                "ttddtc": 13.63,
+                "notes": 13.63
             }
         },
         "uk": {
             "buy": {
-                "tt": 59.62,
-                "tcdd": 59.47,
-                "notes": 59.029
+                "tt": 59.64,
+                "tcdd": 59.49,
+                "notes": 59.048
             },
             "sell": {
-                "ttddtc": 61.39,
-                "notes": 61.39
+                "ttddtc": 61.41,
+                "notes": 61.41
             }
         },
         "usa": {
             "buy": {
-                "tt": 45.7,
+                "tt": 46.2,
                 "tcdd": null,
-                "notes": 45.5
+                "notes": 46.0
             },
             "sell": {
-                "ttddtc": 47.09,
-                "notes": 47.325
+                "ttddtc": 47.6,
+                "notes": 47.838
             }
         },
         "west_africa": {
             "buy": {
-                "tt": 7.56,
+                "tt": 7.62,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 8.28,
+                "ttddtc": 8.34,
                 "notes": null
             }
         }
