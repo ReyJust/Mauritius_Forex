@@ -1,15 +1,15 @@
 {
-    "last_update_dt": "2026-12-11T17:31:26.702389",
+    "last_update_dt": "2026-12-14T16:45:45.867670",
     "forex": {
         "AUD": {
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 30.65
+                "notes": 30.75
             },
             "sell": {
                 "ttddtc": null,
-                "notes": 32.45
+                "notes": 32.5
             }
         },
         "CAD": {
@@ -20,29 +20,29 @@
             },
             "sell": {
                 "ttddtc": null,
-                "notes": 35.0
+                "notes": 34.9
             }
         },
         "CNY": {
             "buy": {
-                "tt": 7.12,
+                "tt": 7.11,
                 "tcdd": null,
                 "notes": 6.2
             },
             "sell": {
                 "ttddtc": 7.75,
-                "notes": 7.67
+                "notes": 7.66
             }
         },
         "EUR": {
             "buy": {
                 "tt": 49.86,
                 "tcdd": null,
-                "notes": 49.4
+                "notes": 49.5
             },
             "sell": {
-                "ttddtc": 51.34,
-                "notes": 54.5
+                "ttddtc": 51.35,
+                "notes": 54.45
             }
         },
         "HKD": {
@@ -69,20 +69,20 @@
         },
         "JPY": {
             "buy": {
-                "tt": 28.6,
+                "tt": 28.61,
                 "tcdd": null,
                 "notes": 28.0
             },
             "sell": {
                 "ttddtc": 29.4,
-                "notes": 29.4
+                "notes": 29.35
             }
         },
         "NZD": {
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 25.05
+                "notes": 25.1
             },
             "sell": {
                 "ttddtc": null,
@@ -97,14 +97,14 @@
             },
             "sell": {
                 "ttddtc": null,
-                "notes": 13.395
+                "notes": 13.4
             }
         },
         "SGD": {
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 36.57
+                "notes": 36.55
             },
             "sell": {
                 "ttddtc": null,
@@ -113,23 +113,23 @@
         },
         "ZAR": {
             "buy": {
-                "tt": 2.7,
+                "tt": 2.73,
                 "tcdd": null,
-                "notes": 2.66
+                "notes": 2.69
             },
             "sell": {
-                "ttddtc": 2.83,
+                "ttddtc": 2.87,
                 "notes": 2.98
             }
         },
         "CHF": {
             "buy": {
-                "tt": 53.46,
+                "tt": 53.5,
                 "tcdd": null,
-                "notes": 53.0
+                "notes": 53.1
             },
             "sell": {
-                "ttddtc": 55.03,
+                "ttddtc": 55.1,
                 "notes": 58.75
             }
         },
@@ -141,29 +141,29 @@
             },
             "sell": {
                 "ttddtc": null,
-                "notes": 13.75
+                "notes": 13.65
             }
         },
         "GBP": {
             "buy": {
-                "tt": 59.68,
+                "tt": 59.7,
                 "tcdd": null,
-                "notes": 59.198
+                "notes": 59.25
             },
             "sell": {
-                "ttddtc": 61.45,
-                "notes": 63.9
+                "ttddtc": 61.48,
+                "notes": 65.85
             }
         },
         "USD": {
             "buy": {
-                "tt": 46.3,
+                "tt": 46.25,
                 "tcdd": null,
                 "notes": 46.1
             },
             "sell": {
-                "ttddtc": 47.68,
-                "notes": 49.9
+                "ttddtc": 47.63,
+                "notes": 49.95
             }
         }
     }
