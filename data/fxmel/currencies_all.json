@@ -1,70 +1,70 @@
 {
-    "last_update_dt": "2026-12-18T07:41:23.297075",
+    "last_update_dt": "2026-12-21T08:19:22.566945",
     "forex": {
         "AUD": {
             "buy": {
-                "tt": 31.1491,
+                "tt": 31.37,
                 "tcdd": null,
-                "notes": 30.1491
+                "notes": 30.37
             },
             "sell": {
-                "ttddtc": 32.7338,
-                "notes": 32.7338
+                "ttddtc": 32.9613,
+                "notes": 32.9613
             }
         },
         "EUR": {
             "buy": {
-                "tt": 49.9365,
+                "tt": 50.0,
                 "tcdd": null,
-                "notes": 48.6865
+                "notes": 48.75
             },
             "sell": {
-                "ttddtc": 51.4346,
-                "notes": 51.4346
+                "ttddtc": 51.5,
+                "notes": 51.5
             }
         },
         "JPY": {
             "buy": {
-                "tt": 28.9155,
+                "tt": 28.9623,
                 "tcdd": null,
                 "notes": null
             },
             "sell": {
-                "ttddtc": 29.783,
+                "ttddtc": 29.8312,
                 "notes": null
             }
         },
         "ZAR": {
             "buy": {
-                "tt": 2.6633,
+                "tt": 2.6712,
                 "tcdd": null,
-                "notes": 2.6033
+                "notes": 2.6112
             },
             "sell": {
-                "ttddtc": 2.9411,
-                "notes": 2.9411
+                "ttddtc": 2.9512,
+                "notes": 2.9512
             }
         },
         "GBP": {
             "buy": {
-                "tt": 59.5323,
+                "tt": 59.7973,
                 "tcdd": null,
-                "notes": 58.1323
+                "notes": 58.3973
             },
             "sell": {
-                "ttddtc": 61.3182,
-                "notes": 61.3182
+                "ttddtc": 61.5912,
+                "notes": 61.5912
             }
         },
         "USD": {
             "buy": {
-                "tt": 46.5631,
+                "tt": 46.8252,
                 "tcdd": null,
-                "notes": 45.5631
+                "notes": 45.8252
             },
             "sell": {
-                "ttddtc": 47.96,
-                "notes": 48.21
+                "ttddtc": 48.23,
+                "notes": 48.48
             }
         }
     }

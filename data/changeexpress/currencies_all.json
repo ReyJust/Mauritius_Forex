@@ -1,22 +1,22 @@
 {
-    "last_update_dt": "2026-12-18T07:41:23.297075",
+    "last_update_dt": "2026-12-21T08:19:22.566945",
     "forex": {
         "AUD": {
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 30.75
+                "notes": 30.95
             },
             "sell": {
                 "ttddtc": null,
-                "notes": 32.5
+                "notes": 32.75
             }
         },
         "CAD": {
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 33.15
+                "notes": 33.3
             },
             "sell": {
                 "ttddtc": null,
@@ -25,24 +25,24 @@
         },
         "CNY": {
             "buy": {
-                "tt": 7.15,
+                "tt": 7.17,
                 "tcdd": null,
                 "notes": 6.2
             },
             "sell": {
                 "ttddtc": 7.75,
-                "notes": 7.71
+                "notes": 7.73
             }
         },
         "EUR": {
             "buy": {
-                "tt": 49.95,
+                "tt": 49.97,
                 "tcdd": null,
                 "notes": 49.5
             },
             "sell": {
-                "ttddtc": 51.44,
-                "notes": 54.5
+                "ttddtc": 51.46,
+                "notes": 53.9
             }
         },
         "HKD": {
@@ -69,12 +69,12 @@
         },
         "JPY": {
             "buy": {
-                "tt": 28.85,
+                "tt": 28.9,
                 "tcdd": null,
-                "notes": 28.2
+                "notes": 28.25
             },
             "sell": {
-                "ttddtc": 29.63,
+                "ttddtc": 29.7,
                 "notes": 29.6
             }
         },
@@ -82,11 +82,11 @@
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 25.15
+                "notes": 25.3
             },
             "sell": {
                 "ttddtc": null,
-                "notes": 26.5
+                "notes": 26.85
             }
         },
         "SAR": {
@@ -104,11 +104,11 @@
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 36.75
+                "notes": 36.85
             },
             "sell": {
                 "ttddtc": null,
-                "notes": 38.8
+                "notes": 38.95
             }
         },
         "ZAR": {
@@ -119,25 +119,25 @@
             },
             "sell": {
                 "ttddtc": 2.87,
-                "notes": 2.95
+                "notes": 2.92
             }
         },
         "CHF": {
             "buy": {
-                "tt": 53.6,
+                "tt": 53.9,
                 "tcdd": null,
-                "notes": 53.2
+                "notes": 53.45
             },
             "sell": {
-                "ttddtc": 55.15,
-                "notes": 58.85
+                "ttddtc": 55.45,
+                "notes": 57.5
             }
         },
         "AED": {
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 12.35
+                "notes": 12.3
             },
             "sell": {
                 "ttddtc": null,
@@ -146,24 +146,24 @@
         },
         "GBP": {
             "buy": {
-                "tt": 59.55,
+                "tt": 59.78,
                 "tcdd": null,
-                "notes": 59.1
+                "notes": 59.25
             },
             "sell": {
-                "ttddtc": 61.3,
-                "notes": 64.25
+                "ttddtc": 61.56,
+                "notes": 63.9
             }
         },
         "USD": {
             "buy": {
-                "tt": 46.57,
+                "tt": 46.8,
                 "tcdd": null,
-                "notes": 46.5
+                "notes": 46.65
             },
             "sell": {
-                "ttddtc": 47.96,
-                "notes": 49.9
+                "ttddtc": 48.2,
+                "notes": 49.65
             }
         }
     }
