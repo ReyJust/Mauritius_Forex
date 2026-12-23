@@ -1,22 +1,22 @@
 {
-    "last_update_dt": "2026-12-22T08:23:16.570037",
+    "last_update_dt": "2026-12-23T08:14:02.308979",
     "forex": {
         "australia": {
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 30.95
+                "notes": 31.0
             },
             "sell": {
                 "ttddtc": null,
-                "notes": 32.7
+                "notes": 32.8
             }
         },
         "canada": {
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 33.5
+                "notes": 33.4
             },
             "sell": {
                 "ttddtc": null,
@@ -36,12 +36,12 @@
         },
         "emu": {
             "buy": {
-                "tt": 50.01,
+                "tt": 50.0,
                 "tcdd": null,
                 "notes": 49.6
             },
             "sell": {
-                "ttddtc": 51.5,
+                "ttddtc": 51.49,
                 "notes": 54.0
             }
         },
@@ -69,12 +69,12 @@
         },
         "japan": {
             "buy": {
-                "tt": 28.92,
+                "tt": 28.93,
                 "tcdd": null,
                 "notes": 28.3
             },
             "sell": {
-                "ttddtc": 29.72,
+                "ttddtc": 29.73,
                 "notes": 29.7
             }
         },
@@ -93,7 +93,7 @@
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 25.35
+                "notes": 25.4
             },
             "sell": {
                 "ttddtc": null,
@@ -104,18 +104,18 @@
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 12.4
+                "notes": 12.45
             },
             "sell": {
                 "ttddtc": null,
-                "notes": 13.5
+                "notes": 13.55
             }
         },
         "singapore": {
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 36.85
+                "notes": 36.9
             },
             "sell": {
                 "ttddtc": null,
@@ -124,57 +124,57 @@
         },
         "south_africa": {
             "buy": {
-                "tt": 2.72,
+                "tt": 2.71,
                 "tcdd": null,
-                "notes": 2.68
+                "notes": 2.67
             },
             "sell": {
-                "ttddtc": 2.86,
+                "ttddtc": 2.85,
                 "notes": 2.93
             }
         },
         "switzerland": {
             "buy": {
-                "tt": 53.98,
+                "tt": 54.0,
                 "tcdd": null,
-                "notes": 53.5
+                "notes": 53.6
             },
             "sell": {
-                "ttddtc": 55.55,
-                "notes": 57.5
+                "ttddtc": 55.6,
+                "notes": 57.75
             }
         },
         "ua_emirates": {
             "buy": {
                 "tt": null,
                 "tcdd": null,
-                "notes": 12.35
+                "notes": 12.3
             },
             "sell": {
                 "ttddtc": null,
-                "notes": 13.75
+                "notes": 13.7
             }
         },
         "uk": {
             "buy": {
-                "tt": 59.7,
+                "tt": 59.72,
                 "tcdd": null,
-                "notes": 59.2
+                "notes": 59.25
             },
             "sell": {
-                "ttddtc": 61.45,
-                "notes": 64.0
+                "ttddtc": 61.5,
+                "notes": 64.2
             }
         },
         "usa": {
             "buy": {
-                "tt": 46.79,
+                "tt": 46.8,
                 "tcdd": null,
-                "notes": 46.65
+                "notes": 46.7
             },
             "sell": {
-                "ttddtc": 48.19,
-                "notes": 49.75
+                "ttddtc": 48.2,
+                "notes": 49.95
             }
         }
     }
