@@ -1,36 +1,36 @@
 {
-    "last_update_dt": "2026-12-31T08:53:55.126788",
+    "last_update_dt": "2026-12-31T17:40:09.645619",
     "forex": {
         "australia": {
             "buy": {
-                "tt": 29.55,
+                "tt": 30.6,
                 "tcdd": null,
-                "notes": 29.3
+                "notes": 30.5
             },
             "sell": {
-                "ttddtc": 31.4,
-                "notes": 32.5
+                "ttddtc": 32.4,
+                "notes": 33.0
             }
         },
         "canada": {
             "buy": {
-                "tt": 31.9,
+                "tt": 32.25,
                 "tcdd": null,
-                "notes": 31.6
+                "notes": 32.5
             },
             "sell": {
-                "ttddtc": 33.3,
-                "notes": 34.5
+                "ttddtc": 34.1,
+                "notes": 35.0
             }
         },
         "china": {
             "buy": {
                 "tt": 7.0,
                 "tcdd": null,
-                "notes": 6.5
+                "notes": 7.0
             },
             "sell": {
-                "ttddtc": 7.7,
+                "ttddtc": 7.6,
                 "notes": 7.7
             }
         },
@@ -38,10 +38,10 @@
             "buy": {
                 "tt": 48.9,
                 "tcdd": null,
-                "notes": 48.5
+                "notes": 48.6
             },
             "sell": {
-                "ttddtc": 50.37,
+                "ttddtc": 50.3613,
                 "notes": 52.0
             }
         },
@@ -49,11 +49,11 @@
             "buy": {
                 "tt": 5.87,
                 "tcdd": null,
-                "notes": 5.72
+                "notes": 5.77
             },
             "sell": {
-                "ttddtc": 6.16,
-                "notes": 6.16
+                "ttddtc": 6.29,
+                "notes": 6.29
             }
         },
         "india": {
@@ -69,12 +69,12 @@
         },
         "japan": {
             "buy": {
-                "tt": 28.35,
+                "tt": 28.47,
                 "tcdd": null,
                 "notes": 28.0
             },
             "sell": {
-                "ttddtc": 29.2,
+                "ttddtc": 29.3174,
                 "notes": 29.7
             }
         },
@@ -91,23 +91,23 @@
         },
         "singapore": {
             "buy": {
-                "tt": 37.1,
+                "tt": 35.75,
                 "tcdd": null,
-                "notes": 36.9
+                "notes": 36.225
             },
             "sell": {
-                "ttddtc": 38.75,
-                "notes": 39.25
+                "ttddtc": 38.45,
+                "notes": 39.0
             }
         },
         "south_africa": {
             "buy": {
-                "tt": 2.65,
+                "tt": 2.61,
                 "tcdd": null,
                 "notes": 2.55
             },
             "sell": {
-                "ttddtc": 2.83,
+                "ttddtc": 2.84,
                 "notes": 2.9
             }
         },
@@ -115,10 +115,10 @@
             "buy": {
                 "tt": 53.05,
                 "tcdd": null,
-                "notes": 52.55
+                "notes": 52.4
             },
             "sell": {
-                "ttddtc": 54.65,
+                "ttddtc": 54.62,
                 "notes": 55.25
             }
         },
@@ -135,23 +135,23 @@
         },
         "uk": {
             "buy": {
-                "tt": 58.55,
+                "tt": 58.59,
                 "tcdd": null,
-                "notes": 58.0
+                "notes": 58.1
             },
             "sell": {
-                "ttddtc": 60.31,
+                "ttddtc": 60.34,
                 "notes": 62.25
             }
         },
         "usa": {
             "buy": {
-                "tt": 46.05,
+                "tt": 46.16,
                 "tcdd": null,
-                "notes": 45.9
+                "notes": 46.0
             },
             "sell": {
-                "ttddtc": 47.45,
+                "ttddtc": 47.5473,
                 "notes": 49.0
             }
         }
